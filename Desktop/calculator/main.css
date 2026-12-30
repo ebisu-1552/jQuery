@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding: 30px;
+    margin-right: 800px;
+}
+
+#display {
+    color: white;
+    background-color: black;
+    height: 30px;
+    margin-bottom: 5px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 40px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+}
+
+button {
+    height: 50p;
+    font-size: 40px;
+    background-color: grey;
+    border-radius: 12px;
+}
+
+.wide {
+    grid-column: span 2;
+}
